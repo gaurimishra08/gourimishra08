@@ -41,13 +41,6 @@ I am a Data Science undergraduate at **Newton School of Technology (Rishihood Un
 
 🔗 [View Project](#) | 🔗 [Live Demo](#)
 
----
-
-## 📂 Other Projects
-
-*(Add more as you build — important for growth)*
-
----
 
 ## 🧠 Technical Skills
 
@@ -79,15 +72,6 @@ Newton School of Technology, Rishihood University (2024–2028)
 
 ---
 
-## 🏆 Extra-Curricular
-
-🏃‍♀️ Kho-Kho  
-🏓 Table Tennis  
-🗣️ Debating  
-🎤 Anchoring  
-✍️ Blogging  
-
----
 
 ## 📊 GitHub Stats
 
@@ -101,13 +85,6 @@ Newton School of Technology, Rishihood University (2024–2028)
 
 ---
 
-## 🔥 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark" />
-</p>
-
----
 
 ## 💡 Fun Fact
 
